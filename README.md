@@ -1,6 +1,5 @@
 # Grandma's Bridge 🌸
 
-cl
 A vintage, minimal, and accessible dashboard designed for elderly users to interact with AI assistance.
 
 ## 🎯 Project Goal
